@@ -1,11 +1,11 @@
 # Coverage checklist
 
 <!-- STUDYGOAT TABLE START -->
-Catalog updated 2026-11-12. 57 sourced tracks contain 311 lessons and 1020 original questions, excluding the university classes. All sourced tracks remain partial. All 50 states and DC have selected jurisdiction-specific lessons. The shared national course is counted once, not once per jurisdiction. No complete certification or state permit course is claimed. Technician also offers 409 separate public-domain NCVEC questions out of 409; these are excluded from the original-question counts above.
+Catalog updated 2026-11-13. 57 sourced tracks contain 347 lessons and 1128 original questions, excluding the university classes. All sourced tracks remain partial. All 50 states and DC have selected jurisdiction-specific lessons. The shared national course is counted once, not once per jurisdiction. No complete certification or state permit course is claimed. Technician also offers 409 separate public-domain NCVEC questions out of 409; these are excluded from the original-question counts above.
 
 | Track | Lessons | Questions | Coverage |
 | --- | ---: | ---: | --- |
-| Security+ SY0-701 | 14 | 64 | Selected security foundations, assets, governance and incident response |
+| Security+ SY0-701 | 50 | 172 | Selected foundations mapped to all 28 SY0-701 objectives; every objective remains partial |
 | FAA Part 107 | 35 | 146 | Selected drone rules, night/people/vehicle operations, weather and performance |
 | CAP Cadet Study | 38 | 156 | Selected lessons and practice in all 16 Learn to Lead chapters |
 | Wilderness First Aid | 4 | 20 | Provider-neutral safety and heat awareness |
@@ -97,10 +97,11 @@ Every state and DC now has selected jurisdiction-specific content. See [All Stat
 
 ### Security+ SY0-701
 
-- [ ] Remaining threats, vulnerabilities and architecture objectives
-- [ ] Broader security operations and governance/risk/compliance details
-- [ ] Remaining objectives 1.1 to 1.4 and complete domain mapping
-- [ ] Performance-based exercises and a validated full-exam blueprint
+- [x] Selected introductory material mapped to all 28 version 6.0 baseline objectives
+- [x] Objective-specific practice and explicit gaps for every objective
+- [x] Original fictional least-privilege and offboarding access-review lab
+- [ ] Deeper instruction and practice within every objective, including platform-specific configuration and investigation
+- [ ] Full practical exercise set and a validated full-exam blueprint
 - [ ] Current CompTIA exam availability and latest objective revision remain unconfirmed
 
 ### FAA Part 107
