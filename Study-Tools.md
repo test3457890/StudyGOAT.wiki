@@ -57,7 +57,12 @@ New tracks use fixed original questions with checked source sections. Their Prac
 Choose Classes, Certifications or Driving Tests, then use the course or state search. FAA study is Part 107 drone preparation. University and custom courses keep their existing tools. The CPSC 222 class includes a finite-state-machine lab.
 
 <!-- STUDYGOAT SUMMARY START -->
-Catalog updated 2026-11-13. 57 sourced tracks contain 355 lessons and 1144 original questions, excluding the university classes. All sourced tracks remain partial. All 50 states and DC have selected jurisdiction-specific lessons. The shared national course is counted once, not once per jurisdiction. No complete certification or state permit course is claimed. Technician also offers 409 separate public-domain NCVEC questions out of 409; these are excluded from the original-question counts above.
+Catalog updated 2026-11-13. 57 sourced tracks contain 442 lessons and 1242 original questions, excluding the university classes. All sourced tracks remain partial. All 50 states and DC have selected jurisdiction-specific lessons. The shared national course is counted once, not once per jurisdiction. Full-manual reading checklists and official links are available for all 51 jurisdictions. Reading assignments do not expand the selected built-in question coverage. No complete certification or state permit course is claimed. Technician also offers 409 separate public-domain NCVEC questions out of 409; these are excluded from the original-question counts above.
 <!-- STUDYGOAT SUMMARY END -->
 
 The national course covers attention/distraction, speed and seat-belt safety. It does not verify state laws or permit requirements. State-specific courses have their own selected sources and gaps. Read Sources & coverage before relying on any course.
+
+
+## Saved official-reading paths
+
+Choose Open saved study path on a course home screen. Reading/preparation checks persist with existing progress and Settings backups. The paths cover 56 courses and 775 assignments, including 13 manual-reading areas for every state and DC. They remain separate from quiz scores and authored lesson coverage. Technician group rows link both guided lessons and exact-group pool practice. Security+ also offers log-triage, allowlist and baseline labs; FAA offers a synthetic chart lab.
