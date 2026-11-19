@@ -1,6 +1,6 @@
 # Amateur Radio Technician
 
-Updated November 13, 2026. The course now has 78 guided lessons and 106 original concept questions, including two lessons for each of the 35 published groups. Separate pool study now contains all 409 public-domain NCVEC questions, all three published diagrams and original StudyGOAT explanations for every answer. All 409 pool items appear once across the group walkthroughs. Independent review and practical instruction remain pending.
+Updated November 13, 2026. The course now has 78 guided lessons and 106 original concept questions, including two lessons for each of the 35 published groups. Separate pool study now contains all 409 public-domain NCVEC questions, all three published diagrams and original StudyGOAT explanations for every answer. The group walkthroughs include each of the 409 pool items once. Independent review and practical instruction remain pending.
 
 ## Study and practice exams
 
