@@ -5,11 +5,11 @@ Catalog updated 2026-11-13. 57 sourced tracks contain 442 lessons and 1242 origi
 
 | Track | Lessons | Questions | Coverage |
 | --- | ---: | ---: | --- |
-| Security+ SY0-701 | 53 | 172 | All 28 objective areas, selected foundations and four fictional applied exercises |
-| FAA Part 107 | 49 | 174 | 17-task/176-code inventory, selected chart, weather and flight instruction |
+| Security+ SY0-701 | 53 | 172 | Selected foundations mapped to all 28 SY0-701 objectives. Every objective remains partial. |
+| FAA Part 107 | 49 | 174 | 17-task and 176-code ACS inventory, with selected chart, weather, radio, emergency, and flight instruction |
 | CAP Cadet Study | 38 | 156 | Selected lessons and practice in all 16 Learn to Lead chapters |
 | Wilderness First Aid | 12 | 36 | Provider-neutral scene safety, heat/cold, lightning and altitude recognition |
-| Amateur Radio Technician | 78 | 106 | All 35 groups have guided lessons; separate 409-item pool, explanations, diagrams and practice exams |
+| Amateur Radio Technician | 78 | 106 | Guided lessons cover all 35 groups. The 409-question pool has explanations, diagrams, and 35-group practice exams. |
 | Arizona Driving Prep | 6 | 30 | Selected Arizona signs, signals, yielding and crossings |
 | New Jersey Driving Prep | 6 | 24 | Selected NJ intersections, turns and school-bus situations |
 | California Driving Prep | 4 | 16 | Selected California turns, merging and lane changes |
