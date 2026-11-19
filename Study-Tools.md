@@ -66,3 +66,6 @@ The national course covers attention/distraction, speed and seat-belt safety. It
 ## Saved official-reading paths
 
 Choose Open saved study path on a course home screen. Reading/preparation checks persist with existing progress and Settings backups. The paths cover 56 courses and 775 assignments, including 13 manual-reading areas for every state and DC. They remain separate from quiz scores and authored lesson coverage. Technician group rows link both guided lessons and exact-group pool practice. Security+ also offers log-triage, allowlist and baseline labs; FAA offers a synthetic chart lab.
+
+
+See [Saved study paths](Study-Paths) for how to open, save, and resume a plan.
