@@ -5,11 +5,11 @@ Catalog updated 2026-11-13. 57 sourced tracks contain 442 lessons and 1242 origi
 
 | Track | Lessons | Questions | Coverage |
 | --- | ---: | ---: | --- |
-| Security+ SY0-701 | 53 | 172 | All 28 objective areas, selected foundations and four fictional applied exercises |
-| FAA Part 107 | 49 | 174 | 17-task/176-code inventory, selected chart, weather and flight instruction |
+| Security+ SY0-701 | 53 | 172 | Selected foundations mapped to all 28 SY0-701 objectives. Every objective remains partial. |
+| FAA Part 107 | 49 | 174 | 17-task and 176-code ACS inventory, with selected chart, weather, radio, emergency, and flight instruction |
 | CAP Cadet Study | 38 | 156 | Selected lessons and practice in all 16 Learn to Lead chapters |
 | Wilderness First Aid | 12 | 36 | Provider-neutral scene safety, heat/cold, lightning and altitude recognition |
-| Amateur Radio Technician | 78 | 106 | All 35 groups have guided lessons; separate 409-item pool, explanations, diagrams and practice exams |
+| Amateur Radio Technician | 78 | 106 | Guided lessons cover all 35 groups. The 409-question pool has explanations, diagrams, and 35-group practice exams. |
 | Arizona Driving Prep | 6 | 30 | Selected Arizona signs, signals, yielding and crossings |
 | New Jersey Driving Prep | 6 | 24 | Selected NJ intersections, turns and school-bus situations |
 | California Driving Prep | 4 | 16 | Selected California turns, merging and lane changes |
@@ -74,7 +74,7 @@ Catalog updated 2026-11-13. 57 sourced tracks contain 442 lessons and 1242 origi
 - All 50 states and DC have selected local lessons, full-manual links and 13-part reading checklists.
 - 56 courses have saved reading paths with 775 assignments. Checks record preparation, not graded mastery.
 
-## Remaining work
+## Remaining curriculum and review work
 
 Full authored state handbook coverage and current law/edition review remain unfinished. Security+, FAA and CAP need deeper objective coverage and independent review. Current CompTIA availability/revision is unconfirmed. WFA still needs the actual provider syllabus, qualified review and supervised skills. Technician needs independent review and practical instruction. The CAP Achievement 16 chapter discrepancy remains unresolved.
 
@@ -137,3 +137,5 @@ See the [completion review](https://github.com/test3457890/StudyGOAT/blob/main/d
 | Wyoming | National foundations and state-specific partial course |
 | District of Columbia | National foundations and state-specific partial course |
 <!-- STUDYGOAT DIRECTORY END -->
+
+Reading checklists help you work through the official manual for each jurisdiction. The built-in lessons and questions cover selected topics. See the [completion review](https://github.com/test3457890/StudyGOAT/blob/main/docs/Completion%20Review.md) for sources, coverage gaps, and review status.
