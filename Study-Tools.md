@@ -14,6 +14,16 @@ Practice a selected topic or answer questions across multiple topics. The built-
 
 Use a dedicated exam practice mode with configurable question selections and supported question types. Practice exams are study aids, not official or proctored certification exams.
 
+## CS 315 exam practice
+
+Open **Classes → CS 315 → CPSC 315 exam practice**.
+
+- **Exam mode** gives you 25 questions, including five Draw it exercises. Turn on the timer if you want one. Hints and explanations appear after you finish. The final score is out of 100, and misses go to **Review again**.
+- **Kahoot-style speed round** gives you eight questions in three minutes. It mixes multiple choice, select all, True or False, and Draw it.
+- **Draw it** checks your boxes and shows the worked steps. **Print worksheet** opens a one-page blank worksheet for pencil practice.
+- **Cheat sheet** lets you choose notes and print one 10-inch-wide by 8-inch-tall landscape page. You can also open it from **Learn → Printable cheat sheet**. Print at actual size to keep the sheet dimensions. Choices reset when you reload the app.
+- **Search practice topics** starts a focused round. **Final Cram** helps you revisit misses. **Completed attempts** reopens saved results and question details. The separate **Practice Test** keeps its own **Completed tests** history.
+
 ## Quiz Prep
 
 Organize review around an upcoming quiz or exam and choose the topics you want to study.
@@ -57,7 +67,7 @@ New tracks use fixed original questions with checked source sections. Their Prac
 Choose Classes, Certifications or Driving Tests, then use the course or state search. FAA study is Part 107 drone preparation. University and custom courses keep their existing tools. The CPSC 222 class includes a finite-state-machine lab.
 
 <!-- STUDYGOAT SUMMARY START -->
-Catalog updated 2026-11-13. 57 sourced tracks contain 442 lessons and 1242 original questions, excluding the university classes. All sourced tracks remain partial. All 50 states and DC have selected jurisdiction-specific lessons. The shared national course is counted once, not once per jurisdiction. Full-manual reading checklists and official links are available for all 51 jurisdictions. Reading assignments do not expand the selected built-in question coverage. No complete certification or state permit course is claimed. Technician also offers 409 separate public-domain NCVEC questions out of 409; these are excluded from the original-question counts above.
+Catalog updated 2026-11-23. 57 sourced tracks contain 568 lessons and 1534 original questions, excluding the original academic learning modules. All sourced tracks remain partial. All 50 states and DC have selected jurisdiction-specific lessons. The shared national course is counted once, not once per jurisdiction. Full-manual reading checklists and official links are available for all 51 jurisdictions. Reading assignments do not expand the selected built-in question coverage. No complete certification or state permit course is claimed. Technician also offers 409 separate public-domain NCVEC questions out of 409; these are excluded from the original-question counts above.
 <!-- STUDYGOAT SUMMARY END -->
 
 The national course covers attention/distraction, speed and seat-belt safety. It does not verify state laws or permit requirements. State-specific courses have their own selected sources and gaps. Read Sources & coverage before relying on any course.

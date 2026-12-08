@@ -21,6 +21,8 @@ Explore how StudyGOAT organizes courses and study activities. Help improve accur
 
 - [Getting Started](https://github.com/test3457890/StudyGOAT/wiki/Getting-Started)
 - [Study Tools](https://github.com/test3457890/StudyGOAT/wiki/Study-Tools)
+- [CS 315 exam practice and paper study](https://github.com/test3457890/StudyGOAT/wiki/Study-Tools#cs-315-exam-practice)
+- [StudyGOAT release notes](https://github.com/test3457890/StudyGOAT/blob/main/CHANGELOG.md)
 - [StudyGOAT for Students](https://github.com/test3457890/StudyGOAT/wiki/For-Students)
 - [StudyGOAT for Certifications](https://github.com/test3457890/StudyGOAT/wiki/For-Certifications)
 - [Custom Courses](https://github.com/test3457890/StudyGOAT/wiki/Custom-Courses)
@@ -33,7 +35,7 @@ Explore how StudyGOAT organizes courses and study activities. Help improve accur
 ## Current project status
 
 <!-- STUDYGOAT SUMMARY START -->
-Catalog updated 2026-11-13. 57 sourced tracks contain 442 lessons and 1242 original questions, excluding the university classes. All sourced tracks remain partial. All 50 states and DC have selected jurisdiction-specific lessons. The shared national course is counted once, not once per jurisdiction. Full-manual reading checklists and official links are available for all 51 jurisdictions. Reading assignments do not expand the selected built-in question coverage. No complete certification or state permit course is claimed. Technician also offers 409 separate public-domain NCVEC questions out of 409; these are excluded from the original-question counts above.
+Catalog updated 2026-11-23. 57 sourced tracks contain 568 lessons and 1534 original questions, excluding the original academic learning modules. All sourced tracks remain partial. All 50 states and DC have selected jurisdiction-specific lessons. The shared national course is counted once, not once per jurisdiction. Full-manual reading checklists and official links are available for all 51 jurisdictions. Reading assignments do not expand the selected built-in question coverage. No complete certification or state permit course is claimed. Technician also offers 409 separate public-domain NCVEC questions out of 409; these are excluded from the original-question counts above.
 <!-- STUDYGOAT SUMMARY END -->
 
 The [roadmap](https://github.com/test3457890/StudyGOAT/wiki/Roadmap) separates existing capabilities from proposals. A public GitHub repository does not automatically mean the GitHub Pages website is live.
