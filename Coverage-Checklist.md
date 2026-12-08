@@ -70,13 +70,13 @@ Catalog updated 2026-11-13. 57 sourced tracks contain 442 lessons and 1242 origi
 - FAA has all 17 tasks and 176 printed knowledge codes inventoried, selected instruction and a synthetic chart lab.
 - Security+ has 28 objective routes and four fictional applied exercises.
 - CAP has reading paths for 16 leadership chapters and seven aerospace modules.
-- WFA has provider-follow-up assignments; medical skill sign-off remains external.
+- WFA has ASHI / HSI instructor follow-up assignments. The instructor assesses practical skills.
 - All 50 states and DC have selected local lessons, full-manual links and 13-part reading checklists.
 - 56 courses have saved reading paths with 775 assignments. Checks record preparation, not graded mastery.
 
 ## Remaining curriculum and review work
 
-Full authored state handbook coverage and current law/edition review remain unfinished. Security+, FAA and CAP need deeper objective coverage and independent review. Current CompTIA availability/revision is unconfirmed. WFA still needs the actual provider syllabus, qualified review and supervised skills. Technician needs independent review and practical instruction. The CAP Achievement 16 chapter discrepancy remains unresolved.
+Full authored state handbook coverage and current law/edition review remain unfinished. Security+, FAA and CAP need deeper objective coverage and independent review. Current CompTIA availability/revision is unconfirmed. WFA still needs a review against the full ASHI / HSI course materials and qualified evaluation of practical skills. Technician needs independent review and practical instruction. The CAP Achievement 16 chapter discrepancy remains unresolved.
 
 See the [completion review](https://github.com/test3457890/StudyGOAT/blob/main/docs/Completion%20Review.md) for exact scope and validation.
 
