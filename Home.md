@@ -34,11 +34,11 @@ Explore how StudyGOAT organizes courses and study activities. Help improve accur
 
 ## Current project status
 
-<!-- STUDYGOAT SUMMARY START -->
-Catalog updated 2026-11-23. 57 sourced tracks contain 568 lessons and 1534 original questions, excluding the original academic learning modules. All sourced tracks remain partial. All 50 states and DC have selected jurisdiction-specific lessons. The shared national course is counted once, not once per jurisdiction. Full-manual reading checklists and official links are available for all 51 jurisdictions. Reading assignments do not expand the selected built-in question coverage. No complete certification or state permit course is claimed. Technician also offers 409 separate public-domain NCVEC questions out of 409; these are excluded from the original-question counts above.
-<!-- STUDYGOAT SUMMARY END -->
+See the [catalog shipped on main](https://github.com/test3457890/StudyGOAT/blob/main/README.md#study-program-status) and the [catalog preview for draft PR #90](https://github.com/test3457890/StudyGOAT/blob/4bd35110697ca59d592b335371673c7d4e0e7af4/README.md#study-program-status).
 
 The [roadmap](https://github.com/test3457890/StudyGOAT/wiki/Roadmap) separates existing capabilities from proposals. A public GitHub repository does not automatically mean the GitHub Pages website is live.
+
+For the four proposed courses, see the [draft course preview](Draft-Course-Preview).
 
 ## Important information
 
