@@ -29,6 +29,11 @@
 
 - [Saved study paths](Study-Paths)
 
+## Cisco and training expansion
+
+- [Cisco Junior Cybersecurity Analyst prep](Cisco-Junior-Cybersecurity-Analyst)
+- [Federal, cybersecurity and emergency management courses](Training-Expansion)
+
 ## Network+ and government study
 
 - [Network+ and government study](Draft-Course-Preview)

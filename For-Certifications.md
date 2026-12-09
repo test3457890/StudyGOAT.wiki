@@ -18,3 +18,8 @@ StudyGOAT build `2026.12.08.3` includes the following four courses. Open the [ho
 - [DoD Mandatory CUI Training prep](DoD-CUI-Training-Prep)
 - [DoD Cyber Awareness Challenge prep](DoD-Cyber-Awareness-Prep)
 - [Cyber Supply Chain Risk Management prep](Cyber-Supply-Chain-Risk-Prep)
+
+## Build 2026.12.08.4
+
+- [Cisco Junior Cybersecurity Analyst prep](Cisco-Junior-Cybersecurity-Analyst)
+- [Federal, cybersecurity and emergency management courses](Training-Expansion)

@@ -40,6 +40,8 @@ The [roadmap](https://github.com/test3457890/StudyGOAT/wiki/Roadmap) separates e
 
 See [Network+ and government study](Draft-Course-Preview) for the courses added in build `2026.12.08.3`.
 
+See [the full training expansion](Training-Expansion) for the federal, technical cybersecurity, and emergency management modules published in build `2026.12.08.4`.
+
 ## Important information
 
 StudyGOAT is an independent learning tool. It is not endorsed by any school, employer, certification organization, or exam provider unless explicitly stated otherwise. It does not guarantee a passing grade or certification. Always confirm requirements with your professor, employer, or official exam provider.
