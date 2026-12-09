@@ -66,7 +66,7 @@ New tracks use fixed original questions with checked source sections. Their Prac
 
 Choose Classes, Certifications or Driving Tests, then use the course or state search. FAA study is Part 107 drone preparation. University and custom courses keep their existing tools. The CPSC 222 class includes a finite-state-machine lab.
 
-See the [catalog shipped on main](https://github.com/test3457890/StudyGOAT/blob/main/README.md#study-program-status) and the [catalog preview for draft PR #90](https://github.com/test3457890/StudyGOAT/blob/4bd35110697ca59d592b335371673c7d4e0e7af4/README.md#study-program-status).
+See the [published catalog](https://github.com/test3457890/StudyGOAT/blob/main/README.md#study-program-status) for the current course inventory and counts.
 
 The national course covers attention/distraction, speed and seat-belt safety. It does not verify state laws or permit requirements. State-specific courses have their own selected sources and gaps. Read Sources & coverage before relying on any course.
 

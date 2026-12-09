@@ -29,9 +29,9 @@
 
 - [Saved study paths](Study-Paths)
 
-## Course preview
+## Network+ and government study
 
-- [Draft course preview](Draft-Course-Preview)
+- [Network+ and government study](Draft-Course-Preview)
 - [CompTIA Network+ N10-009](Network-Plus)
 - [DoD Mandatory CUI Training prep](DoD-CUI-Training-Prep)
 - [DoD Cyber Awareness Challenge prep](DoD-Cyber-Awareness-Prep)

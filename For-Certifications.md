@@ -1,6 +1,6 @@
 # Certifications and professional learning
 
-See the [catalog shipped on main](https://github.com/test3457890/StudyGOAT/blob/main/README.md#study-program-status) and the [catalog preview for draft PR #90](https://github.com/test3457890/StudyGOAT/blob/4bd35110697ca59d592b335371673c7d4e0e7af4/README.md#study-program-status).
+See the [published catalog](https://github.com/test3457890/StudyGOAT/blob/main/README.md#study-program-status) for the current course inventory and counts.
 
 Start with Learn, then Practice and Play. Open Sources & coverage before using a track. Review Mistakes after a quiz. Practice Test draws ten distinct questions from the available slice, not a full certification blueprint.
 
@@ -10,9 +10,9 @@ See the individual track pages and Roadmap for gaps. Do not upload confidential 
 
 See the [Coverage Checklist](https://github.com/test3457890/StudyGOAT/wiki/Coverage-Checklist) for all 16 CAP chapters, state availability and remaining implementation work.
 
-## Draft course preview
+## New in build 2026.12.08.3
 
-The four course pages describe work in [draft PR #90](https://github.com/test3457890/StudyGOAT/pull/90).
+StudyGOAT build `2026.12.08.3` includes the following four courses. Open the [hosted app](https://test3457890.github.io/StudyGOAT/StudyGOAT.html) or see the [published catalog](https://github.com/test3457890/StudyGOAT/blob/main/README.md#study-program-status).
 
 - [CompTIA Network+ N10-009](Network-Plus)
 - [DoD Mandatory CUI Training prep](DoD-CUI-Training-Prep)

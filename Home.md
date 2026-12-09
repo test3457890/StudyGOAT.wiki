@@ -34,11 +34,11 @@ Explore how StudyGOAT organizes courses and study activities. Help improve accur
 
 ## Current project status
 
-See the [catalog shipped on main](https://github.com/test3457890/StudyGOAT/blob/main/README.md#study-program-status) and the [catalog preview for draft PR #90](https://github.com/test3457890/StudyGOAT/blob/4bd35110697ca59d592b335371673c7d4e0e7af4/README.md#study-program-status).
+See the [published catalog](https://github.com/test3457890/StudyGOAT/blob/main/README.md#study-program-status) for the current course inventory and counts.
 
 The [roadmap](https://github.com/test3457890/StudyGOAT/wiki/Roadmap) separates existing capabilities from proposals. A public GitHub repository does not automatically mean the GitHub Pages website is live.
 
-For the four proposed courses, see the [draft course preview](Draft-Course-Preview).
+See [Network+ and government study](Draft-Course-Preview) for the courses added in build `2026.12.08.3`.
 
 ## Important information
 

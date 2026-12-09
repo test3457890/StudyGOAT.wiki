@@ -1,6 +1,6 @@
 # Coverage checklist
 
-See the [catalog shipped on main](https://github.com/test3457890/StudyGOAT/blob/main/README.md#study-program-status) and the [catalog preview for draft PR #90](https://github.com/test3457890/StudyGOAT/blob/4bd35110697ca59d592b335371673c7d4e0e7af4/README.md#study-program-status).
+See the [published catalog](https://github.com/test3457890/StudyGOAT/blob/main/README.md#study-program-status) for the current course inventory and counts.
 
 ## Implemented and checked
 
